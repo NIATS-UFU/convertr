@@ -1,0 +1,26 @@
+Package: convertr
+Type: Package
+Title: Fast conversion of data files between CSV, EDF, Feather and Parquet formats
+Version: 0.1.0
+Authors@R: c(person(
+    given = "Ariana",
+    family = "Moura Cabral",
+    email = "arianacabral57@ufu.br",
+    role = c("aut", "cre"),
+    comment = c(ORCID = "0000-0002-9804-353X")),
+    person(
+    given = "Adriano",
+    family = "de Oliveira Andrade",
+    email = "adriano@ufu.br",
+    role = c("aut"),
+    comment = c(ORCID = "0000-0002-5689-6606")))
+Description: Provides a fast and efficient R interface for converting
+    data files between CSV, EDF, Feather, and Parquet formats.
+    The package uses optimized command-line tools for high-speed
+    conversion while preserving signal information and metadata.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: false
+Config/roxygen2/version: 8.0.0
+URL: https://github.com/arianacabral/convertr
+BugReports: https://github.com/arianacabral/convertr/issues
