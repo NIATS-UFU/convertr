@@ -27,10 +27,9 @@ high-performance command-line tools for converting data files between
 You can install the development version of `convertr` like so:
 
 ``` r
-install.packages(
-  "https://github.com/NIATS-UFU/convertr/releases/download/v0.1.0/convertr_0.1.0.tar.gz",
-  repos = NULL,
-  type = "source"
+install.packages("remotes")
+remotes::install_url(
+  "https://github.com/NIATS-UFU/convertr/releases/download/v0.1.0/convertr_0.1.0.tar.gz"
 )
 ```
 
