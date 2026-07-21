@@ -11,16 +11,16 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/arianacabral/convertr/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/NIATS-UFU/convertr/blob/main/DESCRIPTION)
 
 Moura Cabral A, de Oliveira Andrade A (2026). *convertr: Fast conversion
 of data files between CSV, EDF, Feather and Parquet formats*. R package
-version 0.1.0, <https://github.com/arianacabral/convertr>.
+version 0.1.0, <https://github.com/NIATS-UFU/convertr>.
 
     @Manual{,
       title = {convertr: Fast conversion of data files between CSV, EDF, Feather and Parquet formats},
       author = {Ariana {Moura Cabral} and Adriano {de Oliveira Andrade}},
       year = {2026},
       note = {R package version 0.1.0},
-      url = {https://github.com/arianacabral/convertr},
+      url = {https://github.com/NIATS-UFU/convertr},
     }
