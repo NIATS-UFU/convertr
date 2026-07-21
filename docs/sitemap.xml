@@ -1,0 +1,17 @@
+<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>/404.html</loc></url>
+<url><loc>/authors.html</loc></url>
+<url><loc>/index.html</loc></url>
+<url><loc>/LICENSE-text.html</loc></url>
+<url><loc>/LICENSE.html</loc></url>
+<url><loc>/reference/csv2edf.html</loc></url>
+<url><loc>/reference/csv2feather.html</loc></url>
+<url><loc>/reference/csv2parquet.html</loc></url>
+<url><loc>/reference/edf2csv.html</loc></url>
+<url><loc>/reference/edf2feather.html</loc></url>
+<url><loc>/reference/edf2parquet.html</loc></url>
+<url><loc>/reference/edf_folder_convert.html</loc></url>
+<url><loc>/reference/index.html</loc></url>
+<url><loc>/reference/install_converter.html</loc></url>
+</urlset>
+
