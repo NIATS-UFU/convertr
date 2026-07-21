@@ -22,5 +22,5 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: false
 Config/roxygen2/version: 8.0.0
-URL: https://github.com/arianacabral/convertr
-BugReports: https://github.com/arianacabral/convertr/issues
+URL: https://github.com/NIATS-UFU/convertr
+BugReports: https://github.com/NIATS-UFU/convertr/issues
